@@ -39,12 +39,13 @@ To analyze the sales data of ClassicModels and understand its business performan
 
 ''' ROUND 1 '''
 
-Finding 1 – Yearly Sales Performance
-2004 recorded the highest sales of $4,515,905.51 among the three years.
-Finding 2 – Order Status Performance
-Shipped orders contributed $8,865,094.64 in sales, representing the largest share of total sales.
-Finding 3 – Country Performance
-USA ranked first in total sales with $3,273,280.05, followed by Spain and France.
+KEY Findings: 
+
+– Yearly Sales Performance 2004 recorded the highest sales of $4,515,905.51 among the three years.
+
+– Order Status Performance Shipped orders contributed $8,865,094.64 in sales, representing the largest share of total sales.
+
+– Country Performance USA ranked first in total sales with $3,273,280.05, followed by Spain and France.
 
 
 ''' ROUND 2 '''
